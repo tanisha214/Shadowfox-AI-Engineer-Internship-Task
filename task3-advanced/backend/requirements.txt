@@ -1,0 +1,15 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic>=2.8
+pydantic-settings>=2.4
+langgraph>=0.2
+langchain-text-splitters>=0.3
+openai>=1.50
+pypdf>=5.0
+sentence-transformers>=3.0
+torch
+faiss-cpu>=1.8
+flashrank>=0.2
+numpy==1.26.4

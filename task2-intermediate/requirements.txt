@@ -1,0 +1,9 @@
+streamlit>=1.40
+openai>=1.50
+python-dotenv>=1.0
+pypdf>=5.0
+langchain-text-splitters>=0.3
+sentence-transformers>=3.0
+faiss-cpu>=1.8
+numpy
+torch>=2.6
