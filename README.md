@@ -16,3 +16,6 @@ All LLM calls go through OpenRouter's OpenAI-compatible API. Get a key at https:
 - Edit `.env`, then for Task 3 run `docker compose up --build` again (`.env` overrides code defaults).
 - **Task 2 torch/torchvision errors**: `conda create -n shadowfox python=3.11 -y && conda activate shadowfox && pip install -r requirements.txt`.
 - **Docker permission denied (Linux)**: `sudo usermod -aG docker $USER`, then re-login (or use `sudo`).
+
+## Live demo
+- https://drive.google.com/file/d/1Y5LcpiO7p1Ax7_dneObcVwQZQa1Z9Xwm/view?usp=drivesdk
